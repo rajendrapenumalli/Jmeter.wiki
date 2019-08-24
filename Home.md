@@ -195,6 +195,16 @@
   * JMeter Plugins
   * Thread Groups
 
+#### Deploying Application on AWS
+* Installation of Web Application
+* Script Generation
+* Load Generation
+* Monitoring Resources
+* Analyzing Responses
+* Analyzing Results
+* Analyzing Performance
+
+
 
 
 
