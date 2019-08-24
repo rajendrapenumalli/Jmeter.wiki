@@ -167,7 +167,33 @@
 * Using multiple machines for executing tests.
 * Analysing results
 
+#### Report Analysis And Monitoring Resources
+* Statistics available from JMeter
+* Average, Median, Deviation
+* Throughput, 90 Percentile
+* Server Monitoring using JMeter Plugin
+* Resource Utilization Monitoring
+* Perfmon Metric collector Listener
+* Server Agent Batch file
+* Server metrics such as CPU & Memory usage
+* Monitoring and analyzing CPU resources
+* Monitoring Memory Utilization
+* Driving JMeter Tests with ANT
 
+#### Grafana
+* Why Grafana?
+* Installing Grafana
+* Installing Linux
+* Installing InfluxDB
+* Configuring InfluxDB
+* Configuring Graphite
+
+#### Sample Projects
+* with
+  * Correlation
+  * Grafana
+  * JMeter Plugins
+  * Thread Groups
 
 
 
