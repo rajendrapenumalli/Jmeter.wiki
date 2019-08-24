@@ -44,6 +44,11 @@
 * Load Balancing(Lack of Load Balancing/No Load Balancing) Issues
 * Network Connectivity Issues
 * Bad Coding Practices or code is not Optimized for performce 
+* Failing to optimize bandwidth usage 
+  * Some of the elements you can include are the minification of JavaScript, 
+  * the minification of all CSS, 
+  * server side HTTP compression 
+  * optimization of image size and resolution.
 
 #### 1. Introduction
 * Introduction to Performance Testing of Web applications
