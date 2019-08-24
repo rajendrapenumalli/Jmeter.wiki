@@ -146,6 +146,28 @@
 * Downloading a file from server
 * Uploading a file to server
 
+### Testing Databases with JMeter
+* Database Testing with JMeter
+* Setting up jar files
+* JDBC with Oracle
+* JDBC with SQL Server
+* JDBC with MySQL
+* SQL Statements
+
+#### Non-GUI (Command Line)
+* Why Non-GUI?
+* Executing tests in command line
+* Editing a test plan in a text/XML editor
+* JMeter test results in Non-gui mode
+* Load Generation in Command Line
+
+#### JMeter in Distributed Mode
+* What is Distributed Mode?
+* What is Master Slave Configuration?
+* Using multiple machines for executing tests.
+* Analysing results
+
+
 
 
 
