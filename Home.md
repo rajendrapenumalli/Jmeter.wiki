@@ -1,3 +1,13 @@
+### Skills Required
+* Understanding Web Application Architecture
+* HTTP Protocol Basics
+* RestFul API Basics
+* Scripting
+* Correlation
+* Analysis
+
+
+
 #### 1. Introduction
 * Introduction to Performance Testing of Web applications
 * Technical Jargon
