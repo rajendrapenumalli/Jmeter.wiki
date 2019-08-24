@@ -1,2 +1,153 @@
-Welcome to the Jmeter wiki!</br>
-This repo will host sample scripts useful in Creating Meter Projects  </br>
+#### Introduction
+* Introduction to Performance Testing of Web applications
+* Technical Jargon
+* Types of Performance Testing
+* Need for Performance Testing
+* Performance Testing Myths
+* Performance Testing Tools
+* Performance Testing Requirements/Needs
+* Performance Test Life Cycle
+
+#### Installation Configuration and Recording a Script
+* JMeter Installation
+* Java Installation
+* Starting JMeter
+* What is a Scenario?
+* Recording a Scenario
+* Using HTTP(S) Test Script Recorder
+* Understanding the recording concept
+* Setting up Proxy
+* Configuring system to use proxy
+* Configuring Firefox to use proxy
+* Filtering Requests
+* Understanding RegEx
+* Recording steps on a website
+* Using HTTP Proxy server
+* Configuring the browser for recording the test script
+* Configuring Firefox Mozilla
+* Configuring Chrome
+* Configuring IE
+* Record and Playback on sample site
+
+#### Jmeter Logic Controllers
+* What are Logic Controllers?  Why do we need them?
+* Simple Controller
+* Once Only Controller
+* Random Controller
+* Random Order Controller
+* Interleave Controller
+* Switch Controller
+* Recording Controller
+* Loop Controller
+* Runtime Controller
+* Transaction Controller
+* If Controller
+* While Controller
+* Module Controller
+* Include Controller
+* Throughput Controller
+* Critical Section Controller
+* For-Each Controller
+
+#### JMeter Processors
+* What are Pre-Processors? Why do we need them?
+* HTML Link Parser
+* User Parameters
+* Sample Timeout
+
+#### JMeter Post Processors
+* What are PostProcessors? Why do we need them?
+* Regular Expression Extractor
+* Understanding RegEx
+* Debug Post Processor
+* XPath Extractor
+
+#### Timers
+* What are Timers? Why do we need them?
+* What is Think Time?
+* Constant Timer
+* Contant Throughput Timer
+* Uniform Random Timer
+* Gaussian Random Timer
+
+#### Listeners
+* Introduction to Listeners, Why do we need them?
+* View Results Tree Listener
+* View Results in Table
+* Summary Report
+* Aggregate Report
+* Aggregate Graph
+* Response Time Graph
+* Assertion Results
+* Compare Assertion Visualizer
+* Simple Data Writer
+* Generate Summary Results
+* Save Responses to a File
+
+### Functions
+* __threadNum
+* __intSum
+* __longSum
+* __doubleSum
+* __StringFromFile
+* __javaScript
+* __BeanShell
+* __machineIP
+* __machineName
+* __TestPlanName
+* __log
+* __Random
+* __RandomString
+* __property
+* __P
+* __setProperty
+* __time
+* __samplerName
+* __V
+* __FileToString
+* -Custom Functions / User defined Functions
+
+### Bean Shell Scripting
+* Introduction to BeanShell Scripting
+* Setting up BeanShell
+* Eclipse IDE
+* BeanShell Scripting Syntax
+* BeanShell Samplers
+* BeanShell Pre-Processor
+* BeanShell Post-Processor
+* BeanShell Assertion
+* BeanShell Timer
+* BeanShell Listener
+
+### JSR 223/Groovy Scripting
+* Introduction to Groovy Scripting
+* Groovy Scripting Basics
+* Groovy Samplers
+* Groovy Pre-Processor
+* Groovy Post-Processor
+* Groovy Assertion
+* Groovy Timer
+* Groovy Listener
+
+### Correlation
+* Working on correlation scenarios
+* Extraction of data
+* Modification of Data
+* Usage of Modified data
+
+### Plugins, Files, Databases and WebServices
+* What are Plugins?
+* What is a Plugins Manager?
+* How to download Plugins Manager?
+* Installing Plugins Manager
+* Installing Plugins through JMeter Plugins Manager
+
+### Downloading and Uploading of  a file from server
+* Downloading a file from server
+* Uploading a file to server
+
+
+
+
+
+
