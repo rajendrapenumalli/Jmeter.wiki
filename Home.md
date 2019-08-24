@@ -41,8 +41,8 @@
 * Insufficient Resources
 * Slow DB Response
 * Unexpected Surge/Spike in Traffic 
-* Load Balancing Issues
-
+* Load Balancing(Lack of Load Balancing/No Load Balancing) Issues
+* Network Connectivity
 
 #### 1. Introduction
 * Introduction to Performance Testing of Web applications
