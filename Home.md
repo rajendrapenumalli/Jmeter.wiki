@@ -31,9 +31,11 @@
 
 ### Important Terminologies
 * T-Shirt Size of Server(Where Application Running) 
+* Bandwidth Of Server
 
-
-
+### Knowledge of General Performance Production Issues
+* Memory Leaks
+* Connection Leaks
 
 
 #### 1. Introduction
