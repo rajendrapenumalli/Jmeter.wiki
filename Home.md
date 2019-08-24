@@ -43,7 +43,7 @@
 * Unexpected Surge/Spike in Traffic 
 * Load Balancing(Lack of Load Balancing/No Load Balancing) Issues
 * Network Connectivity Issues
-* Bad Coding Practices or code is not Optimized for performce 
+* Bad Coding Practices or code is not Optimized for performance 
 * Failing to optimize bandwidth usage 
   * Some of the elements you can include are the minification of JavaScript, 
   * the minification of all CSS, 
@@ -51,6 +51,19 @@
   * optimization of image size and resolution.
 * Poor Caching
 * Poor Proxies
+
+
+### Layers Of Application and Performance Tuning
+1. Server Settings
+1. Server Hardware
+1. Application Architecture
+1. Improving Client Side loading and rendering
+1. Optimizing Code to Improve Server side execution
+1. DB Query Tuning
+   
+
+
+
 
 #### 1. Introduction
 * Introduction to Performance Testing of Web applications
