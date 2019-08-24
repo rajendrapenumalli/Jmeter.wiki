@@ -14,6 +14,7 @@
 * Resource Utilization
 * Application Throughput
 
+
 ### Aspects need to focus while designing test
 * Reliability of the AUT.
 * Stability under heavy load.
@@ -32,11 +33,12 @@
 ### Important Terminologies
 * T-Shirt Size of Server(Where Application Running) 
 * Bandwidth Of Server
+ 
 
 ### Knowledge of General Performance Production Issues
 * Memory Leaks
 * Connection Leaks
-
+* Insufficient Resources
 
 #### 1. Introduction
 * Introduction to Performance Testing of Web applications
