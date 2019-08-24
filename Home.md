@@ -41,6 +41,7 @@
 * Insufficient Resources
 * Slow DB Response
 * Unexpected Surge/Spike in Traffic 
+* Load Balancing Issues
 
 
 #### 1. Introduction
