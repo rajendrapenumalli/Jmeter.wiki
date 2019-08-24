@@ -49,6 +49,8 @@
   * the minification of all CSS, 
   * server side HTTP compression 
   * optimization of image size and resolution.
+* Poor Caching
+* Poor Proxies
 
 #### 1. Introduction
 * Introduction to Performance Testing of Web applications
