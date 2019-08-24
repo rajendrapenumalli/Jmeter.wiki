@@ -289,6 +289,7 @@
 #### References:
 1. http://www.agileload.com/performance-testing/performance-testing-methodology/performance-symptoms-and-issues
 1. http://www.agileload.com/agileload//blog/2013/06/20/performance-improvement-strategies-for-tomcat-server
+1. http://www.agileload.com/agileload//blog/2013/02/18/web-applications-performance-testing-metrics
 
 
 
