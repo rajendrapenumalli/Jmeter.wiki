@@ -219,7 +219,14 @@
 * For Web Socket Project
 * For API Test Harness
 
-#### 23 .Cloud/Saas Based JMeter Test Service Providers
+
+#### 23 .Debugging Options In Jmeter
+* Console Log
+* Debug Sampler
+* Property View
+
+
+#### 24 .Cloud/Saas Based JMeter Test Service Providers
 * Blaze meter
 * Lodium
 * Flood.io
