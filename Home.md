@@ -1,4 +1,4 @@
-#### Introduction
+#### 1. Introduction
 * Introduction to Performance Testing of Web applications
 * Technical Jargon
 * Types of Performance Testing
@@ -8,7 +8,7 @@
 * Performance Testing Requirements/Needs
 * Performance Test Life Cycle
 
-#### Installation Configuration and Recording a Script
+#### 2. Installation Configuration and Recording a Script
 * JMeter Installation
 * Java Installation
 * Starting JMeter
@@ -29,7 +29,7 @@
 * Configuring IE
 * Record and Playback on sample site
 
-#### Jmeter Logic Controllers
+#### 3. Jmeter Logic Controllers
 * What are Logic Controllers?  Why do we need them?
 * Simple Controller
 * Once Only Controller
@@ -49,20 +49,20 @@
 * Critical Section Controller
 * For-Each Controller
 
-#### JMeter Processors
+#### 4. JMeter Processors
 * What are Pre-Processors? Why do we need them?
 * HTML Link Parser
 * User Parameters
 * Sample Timeout
 
-#### JMeter Post Processors
+#### 5. JMeter Post Processors
 * What are PostProcessors? Why do we need them?
 * Regular Expression Extractor
 * Understanding RegEx
 * Debug Post Processor
 * XPath Extractor
 
-#### Timers
+#### 6. Timers
 * What are Timers? Why do we need them?
 * What is Think Time?
 * Constant Timer
@@ -70,7 +70,7 @@
 * Uniform Random Timer
 * Gaussian Random Timer
 
-#### Listeners
+#### 7. Listeners
 * Introduction to Listeners, Why do we need them?
 * View Results Tree Listener
 * View Results in Table
@@ -84,7 +84,7 @@
 * Generate Summary Results
 * Save Responses to a File
 
-### Functions
+### 8. Functions
 * __threadNum
 * __intSum
 * __longSum
@@ -107,7 +107,7 @@
 * __FileToString
 * -Custom Functions / User defined Functions
 
-### Bean Shell Scripting
+### 8. Bean Shell Scripting
 * Introduction to BeanShell Scripting
 * Setting up BeanShell
 * Eclipse IDE
@@ -119,7 +119,7 @@
 * BeanShell Timer
 * BeanShell Listener
 
-### JSR 223/Groovy Scripting
+### 9. JSR 223/Groovy Scripting
 * Introduction to Groovy Scripting
 * Groovy Scripting Basics
 * Groovy Samplers
@@ -129,24 +129,24 @@
 * Groovy Timer
 * Groovy Listener
 
-### Correlation
+### 10. Correlation
 * Working on correlation scenarios
 * Extraction of data
 * Modification of Data
 * Usage of Modified data
 
-### Plugins, Files, Databases and WebServices
+### 11. Plugins, Files, Databases and WebServices
 * What are Plugins?
 * What is a Plugins Manager?
 * How to download Plugins Manager?
 * Installing Plugins Manager
 * Installing Plugins through JMeter Plugins Manager
 
-### Downloading and Uploading of  a file from server
+### 12. Downloading and Uploading of  a file from server
 * Downloading a file from server
 * Uploading a file to server
 
-### Testing Databases with JMeter
+### 13. Testing Databases with JMeter
 * Database Testing with JMeter
 * Setting up jar files
 * JDBC with Oracle
@@ -154,20 +154,20 @@
 * JDBC with MySQL
 * SQL Statements
 
-#### Non-GUI (Command Line)
+#### 14. Non-GUI (Command Line)
 * Why Non-GUI?
 * Executing tests in command line
 * Editing a test plan in a text/XML editor
 * JMeter test results in Non-gui mode
 * Load Generation in Command Line
 
-#### JMeter in Distributed Mode
+#### 15. JMeter in Distributed Mode
 * What is Distributed Mode?
 * What is Master Slave Configuration?
 * Using multiple machines for executing tests.
 * Analysing results
 
-#### Report Analysis And Monitoring Resources
+#### 16. Report Analysis And Monitoring Resources
 * Statistics available from JMeter
 * Average, Median, Deviation
 * Throughput, 90 Percentile
@@ -180,7 +180,7 @@
 * Monitoring Memory Utilization
 * Driving JMeter Tests with ANT
 
-#### Grafana
+#### 17. Grafana
 * Why Grafana?
 * Installing Grafana
 * Installing Linux
@@ -188,14 +188,14 @@
 * Configuring InfluxDB
 * Configuring Graphite
 
-#### Sample Projects
+#### 18. Sample Projects
 * with
   * Correlation
   * Grafana
   * JMeter Plugins
   * Thread Groups
 
-#### Deploying Application on AWS
+#### 19. Deploying Application on AWS
 * Installation of Web Application
 * Script Generation
 * Load Generation
@@ -204,7 +204,7 @@
 * Analyzing Results
 * Analyzing Performance
 
-#### Web Socket Project
+#### 20 .Web Socket Project
 * Custom Sample Plugin
 * Script Generation
 * Load Generation
@@ -213,6 +213,14 @@
 * Analyzing Results
 * Analyzing Performance
  
+#### 21 .Sample Projects 
+* For Load Testing
+* For Soak Testing
+* For Web Socket Project
+* For API Test Harness
+
+#### References:
+1. 
 
 
 
