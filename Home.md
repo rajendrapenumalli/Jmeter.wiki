@@ -285,8 +285,7 @@
 
 
 #### References:
-1. https://github.com/docker/docker-bench-security
-1. https://blog.docker.com/2015/05/understanding-docker-security-and-best-practices/
+1. http://www.agileload.com/performance-testing/performance-testing-methodology/performance-symptoms-and-issues
 
 
 
