@@ -39,6 +39,7 @@
 * Memory Leaks
 * Connection Leaks
 * Insufficient Resources
+* Slow DB Response
 
 #### 1. Introduction
 * Introduction to Performance Testing of Web applications
