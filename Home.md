@@ -7,11 +7,30 @@
 * Analysis
 * Reporting
 * Work-load Modelling
+* Commands and Utilities for Server Monitoring
 
 ### Key Performance Tuning Objectives (for a Given workload Pattern)
 * Response Time
 * Resource Utilization
 * Application Throughput
+
+### Aspects need to focus while designing test
+* Reliability of the AUT.
+* Stability under heavy load.
+* Capacity – What is the point of degradation of the application?
+* Regression – The effect of new functionality on existing performance, such as response time.
+* Varying user load – The behavior of the application under user ramp-up, user peak load, and ramp down loads.
+
+### Types of Tests 
+* Load
+* Benchmark Testing
+* Stress
+* Soak Testing
+* Regression Testing 
+* Reproducing Productions Issues and Retesting
+
+### Important Terminologies
+* T-Shirt Size of Server(Where Application Running) 
 
 
 
