@@ -6,6 +6,14 @@
 * Correlation
 * Analysis
 * Reporting
+* Work-load Modelling
+
+### Key Performance Tuning Objectives (for a Given workload Pattern)
+* Response Time
+* Resource Utilization
+* Application Throughput
+
+
 
 
 
