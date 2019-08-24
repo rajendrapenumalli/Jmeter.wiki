@@ -40,6 +40,8 @@
 * Connection Leaks
 * Insufficient Resources
 * Slow DB Response
+* Unexpected Surge/Spike in Traffic 
+
 
 #### 1. Introduction
 * Introduction to Performance Testing of Web applications
