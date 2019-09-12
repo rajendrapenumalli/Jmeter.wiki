@@ -46,6 +46,8 @@
 #### Functions in Jmeter
    * ${__BeanShell(import org.apache.jmeter.services.FileServer; FileServer.getFileServer().getBaseDir();)}
    * ${__groogy(import org.apache.jmeter.services.FileServer; FileServer.getFileServer().getBaseDir();)}
+   * ${__time(dd/mm/yyyy,)}
+
 #### Branching
    * if Controller
    * While loop controller
