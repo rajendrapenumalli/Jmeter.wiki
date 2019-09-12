@@ -74,3 +74,22 @@
 #### Debugging Options
 
 #### Options for Running in Headless Mode
+
+
+#### Sample Project Hiearachy
+```
+-- Test fragment (login)
+  -- HTTP Cookie Manager
+  -- HTTP Request (post with username and password)
+-- Test fragment (logout)
+  -- HTTP Cookie Manager
+  -- HTTP request (includes cookie)
+
+--Thread Group
+  -- Transaction Controller
+    -- Module Controller (login)
+    -- HTTP Cookie manager
+    -- HTTP Request
+    -- Module Controller (logout)
+-- Results Tree
+```
