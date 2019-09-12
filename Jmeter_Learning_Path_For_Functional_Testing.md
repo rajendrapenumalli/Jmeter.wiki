@@ -81,10 +81,16 @@ generate \
 #### Clearing Stray Data of Previous Runs
 
 #### Debugging Options
+* Console log
+* Properties view
+* Debug Sampler
 
 #### Options for Running in Headless Mode
-
-
+* -n, --nongui run JMeter in nongui mode
+* -J, --jmeterproperty <argument>=<value>
+* -l, --logfile <argument> logfile name
+* -q, --addprop <argument> additional JMeter property file(s)
+##### Note: jmeter --help list all command line arguments 
 #### Sample Project Hiearachy
 ```
 -- Test fragment (login)
