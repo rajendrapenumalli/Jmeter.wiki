@@ -66,6 +66,8 @@
 #### Designing Test
    * Grouping Samplers using Simple Controller
    * Modularsing Test Divide and Concur
+   * Identifying Common blocks and keep them in fragments and call them using Module Controller
+   * Identifying Common blocks and keep them in fragments and call them other JMeter scripts using include Controller
 
 #### Clearing Stray Data of Previous Runs
 
