@@ -5,9 +5,14 @@
 * Creating Test : 
   * Manually by hand configuring sample data
   * Recording using a proxy 
-  * API -Jmeter Test Stub Generation using Using SwaggerCodeGen 
+  * API -Jmeter Test Stub Generation using Using SwaggerCodeGen
+* Assertions
+  * Using builtin elements 
+  * Using Groovy Assertion:
+    * PASS: SampleResult.setSuccessful(true);
+    * FAIL:SampleResult.setSuccessful(false);  
 * Data Types Used in Jmeter
-  * Static data specific to the environment
+  * Static data  specific to the environment
     * Login Credentials
     * Host
     * port
