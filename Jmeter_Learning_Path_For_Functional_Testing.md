@@ -48,6 +48,8 @@
    * ${__groogy(import org.apache.jmeter.services.FileServer; FileServer.getFileServer().getBaseDir();)}
    * ${__time(dd/mm/yyyy,)}
 
+#### Correlation
+
 #### Branching
    * if Controller
    * While loop controller
