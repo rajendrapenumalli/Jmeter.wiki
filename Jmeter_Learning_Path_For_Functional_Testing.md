@@ -32,6 +32,12 @@
 * Parameterisng request with Variables and Properties
 * Parameterisng request body with Variables and Properties
 
+#### Looping
+
+#### Branching
+
+#### Clearing Stray Data of Previous Runs
+
 #### Debugging Options
 
 #### Options for Running in Headless Mode
