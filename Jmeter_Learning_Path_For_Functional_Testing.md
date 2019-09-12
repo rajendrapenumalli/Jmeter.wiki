@@ -22,7 +22,8 @@
     * Scope
     * Defining @ ThreadGroup Level
     * Creating via Groovy
-    * Getting via Groovy
+    * Getting/passing variable between the steps via Groovy
+    * Sharing object between the steps via Groovy
   * Properties
     * Scope
     * Passing From Command Line Interface in Headless mode
@@ -31,8 +32,13 @@
 #### Creating Robust Script that can run on multiple Environments
 * Parameterisng request with Variables and Properties
 * Parameterisng request body with Variables and Properties
-
 #### Looping
+*  Executing Only once
+*  Executing a Sample/Request in a loop or Until State Changes to Expected Value
+   * With Some Delay between repetitions
+   * With Max_Timeout value
+   * With Max_Count of the repetition count
+#### Functions in Jmeter
 
 #### Branching
 
