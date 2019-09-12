@@ -39,8 +39,16 @@
    * With Max_Timeout value
    * With Max_Count of the repetition count
 #### Functions in Jmeter
+   * ${__BeanShell(import org.apache.jmeter.services.FileServer; FileServer.getFileServer().getBaseDir();)}
+   * ${__groogy(import org.apache.jmeter.services.FileServer; FileServer.getFileServer().getBaseDir();)}
 
 #### Branching
+   * if Controller
+   * While loop controller
+
+#### Designing Test
+   * Grouping Samplers using Simple Controller
+   * Modularsing Test Divide and Concur
 
 #### Clearing Stray Data of Previous Runs
 
