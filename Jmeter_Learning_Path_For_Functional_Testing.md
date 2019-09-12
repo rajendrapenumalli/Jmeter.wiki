@@ -2,6 +2,10 @@
   * Thread Group
   * Samples
   * Listener
+* Creating Test : 
+  * Manually by hand configuring sample data
+  * Recording using a proxy 
+  * API -Jmeter Test Stub Generation using Using SwaggerCodeGen 
 * Data Types Used in Jmeter
   * Static data specific to the environment
     * Login Credentials
