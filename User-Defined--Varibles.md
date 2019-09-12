@@ -3,3 +3,6 @@
 
 ### Overriding selective user defined variables from CLI
 $ jmeter.sh -Jhost=google.co.in -Jport=443 -Jprotocol=http
+
+### Overriding all properties using a file
+$ jmeter.sh
