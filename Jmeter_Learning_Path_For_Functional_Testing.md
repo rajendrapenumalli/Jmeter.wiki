@@ -32,6 +32,11 @@
 #### Creating Robust Script that can run on multiple Environments
 * Parameterisng request with Variables and Properties
 * Parameterisng request body with Variables and Properties
+#### Managing Session across:
+  * Config Element Cookie Manager
+  * Groovy Way extracting and passing cookie as header manager
+  * Samples
+  * Thread Groups
 #### Looping
 *  Executing Only once
 *  Executing a Sample/Request in a loop or Until State Changes to Expected Value
@@ -41,7 +46,6 @@
 #### Functions in Jmeter
    * ${__BeanShell(import org.apache.jmeter.services.FileServer; FileServer.getFileServer().getBaseDir();)}
    * ${__groogy(import org.apache.jmeter.services.FileServer; FileServer.getFileServer().getBaseDir();)}
-
 #### Branching
    * if Controller
    * While loop controller
