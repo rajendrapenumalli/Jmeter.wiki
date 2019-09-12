@@ -20,3 +20,5 @@
     * Getting via Groovy
 * Making 
 * Replacing Request Parameters with Variables and Properties
+* Passing properties between thread groups
+* Passing variables between thread groups
