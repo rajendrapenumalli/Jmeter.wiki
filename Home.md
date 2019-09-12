@@ -174,7 +174,7 @@
 * __FileToString
 * -Custom Functions / User defined Functions
 
-#### 9. Bean Shell Scripting
+#### 9. Bean Shell Scripting (Outdated)
 * Introduction to BeanShell Scripting
 * Setting up BeanShell
 * Eclipse IDE
@@ -186,7 +186,7 @@
 * BeanShell Timer
 * BeanShell Listener
 
-#### 10. JSR 223/Groovy Scripting
+#### 10. JSR 223/Groovy Scripting (Best One)
 * Introduction to Groovy Scripting
 * Groovy Scripting Basics
 * Groovy Samplers
