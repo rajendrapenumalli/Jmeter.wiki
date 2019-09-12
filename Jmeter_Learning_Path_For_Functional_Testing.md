@@ -11,6 +11,7 @@
     * Unique Data that can be used for only one time
     * Stamps
     * Conditionally generated Data 
+    * Resource ID
 * Variables and Properties:
   * User-Defined Variables
     * Scope
