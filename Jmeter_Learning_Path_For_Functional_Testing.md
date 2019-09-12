@@ -28,7 +28,10 @@
     * Passing From Command Line Interface in Headless mode
     * Creating via Groovy
     * Getting via Groovy
-#### Creating Script that can run on multiple Environments
-* Replacing Request Parameters with Variables and Properties
-* Passing properties between thread groups
-* Passing variables between thread groups
+#### Creating Robust Script that can run on multiple Environments
+* Parameterisng request with Variables and Properties
+* Parameterisng request body with Variables and Properties
+
+#### Debugging Options
+
+#### Options for Running in Headless Mode
