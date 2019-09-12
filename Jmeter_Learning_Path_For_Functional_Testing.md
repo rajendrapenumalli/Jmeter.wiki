@@ -93,3 +93,9 @@
     -- Module Controller (logout)
 -- Results Tree
 ```
+#### Tips :
+* Command alias for jmeter 
+* Shortcuts for toggling elements Ctrl+t
+* Creating script that can run accross  environments (dev,qa,stg,prod)
+* Loading Data from Project Path
+  * with a subfolder for each environment
