@@ -6,6 +6,15 @@
   * Manually by hand configuring sample data
   * Recording using a proxy 
   * API -Jmeter Test Stub Generation using Using SwaggerCodeGen
+    - download jar from : wget https://oss.sonatype.org/content/repositories/releases/io/swagger/swagger-codegen-cli/2.2.1/swagger-codegen-cli-2.2.1.jar
+
+```
+java -jar dir/swagger-codegen-cli.jar \
+generate \
+-i resources/2_0/petstore.yaml \
+-l jmeter \
+-o ~/Downloads/swagger-petstore-gen-jmeter
+```
 * Assertions
   * Using builtin elements 
   * Using Groovy Assertion:
