@@ -27,8 +27,8 @@
     * Defining @ Project Level
     * Defining UDV Element
     * Getting via Groovy
-  * Variables
-    * Scope
+  * Variables 
+    * Scope: Local to a thread
     * Defining @ ThreadGroup Level
     * Creating via Groovy
     * Getting/passing variable between the steps via Groovy
