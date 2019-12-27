@@ -4,5 +4,11 @@
 ### Overriding selective user defined variables from CLI
 $ jmeter -n -t testcases/Test.jmx -l log.jtl -Jhost=google.co.in -Jport=443 -Jprotocol=http
 
-### Overriding all properties using a file
-$ jmeter -n -t testcases/Test.jmx -l log.jtl -q
+### Overriding all properties with external file
+* create test.properties file
+```
+threadCount=10
+rampUpTime=20
+loopCount=10
+```
+$ jmeter -n -t testcases/Test.jmx -l log.jtl -p test.properties
