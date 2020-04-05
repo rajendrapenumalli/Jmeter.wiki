@@ -4,3 +4,9 @@
 ##### Sample Use Cases:
 1. Session ID
 2. Resource ID's (user id...etc) 
+##### Using RegExPattren Extractor
+* In general we need to extract we need to extract text/string/token between two boundaries:
+```  
+Format will be <leftboundary>textToextract<rightboundary>
+```
+
