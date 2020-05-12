@@ -1,0 +1,1 @@
+* https://perfmatrix.blogspot.com/2016/10/how-does-jmeter-simulate-browser.html
