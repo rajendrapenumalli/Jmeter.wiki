@@ -7,3 +7,8 @@
 | 3  | Jmeter 5.3  | Openjdk 11  | Jpgc-plugins-manager=1.4  | Jpgc-casutg=2.9  |jmeter.backendlistener.elasticsearch=2.6.11 | 
 
 #### Important Plugins:
+1. Auto Stop Listener Plugin
+1. Correlation Recorder Plugin
+
+#### References:
+1. https://github.com/Blazemeter/CorrelationRecorder
